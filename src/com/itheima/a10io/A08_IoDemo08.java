@@ -9,6 +9,6 @@ public class A08_IoDemo08 {
         char[] buffer = new char[2];
         int len;
         while ((len = fr.read(buffer)) != -1) System.out.print(new String(buffer,0,len));
-
+        fr.close();
     }
 }

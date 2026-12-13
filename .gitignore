@@ -6,6 +6,11 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+### 练习产生的临时文件 ###
+file-practice/
+src/com/itheima/a10io/copy.txt
+src/com/itheima/a10io/*.jpg
+
 ### Eclipse ###
 .apt_generated
 .classpath

@@ -11,5 +11,6 @@ public class A07_IoDemo07 {
         while((tmp = fr.read()) != -1) {
             System.out.print((char)tmp);
         }
+        fr.close();
     }
 }
